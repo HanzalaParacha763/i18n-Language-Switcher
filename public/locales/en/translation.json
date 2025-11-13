@@ -1,0 +1,26 @@
+{
+  "Navbar": {
+    "NavLinks": {
+      "dashboard": "Dashboard",
+      "goals": "Goals",
+      "reports": "Reports",
+      "tests": "Tests"
+    },
+    "manageData": "Manage Data"
+  },
+  "AgeWidget": {
+    "AgeMetrics": {
+    "biologicalAge": "Biological Age",
+    "chronologicalAge": "Chronological Age"
+  },
+    "AgeSlider":{
+      "you": "You"
+    }
+  },
+  "Concerns":{
+    "title": "key Area of Concerns"
+  },
+  "CTA":{
+    "inshights": "New Insights"
+  }
+}

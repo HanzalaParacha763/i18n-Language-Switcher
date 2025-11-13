@@ -1,0 +1,20 @@
+{
+  "Navbar": {
+    "NavLinks": {
+      "dashboard": "Tableau de bord",
+      "goals": "Objectifs",
+      "reports": "Rapports",
+      "tests": "Tests"
+    },
+    "manageData": "Gérer les données"
+  },
+  "AgeWidget": {
+    "AgeMetrics": {
+      "biologicalAge": "Âge biologique",
+      "chronologicalAge": "Âge chronologique"
+    },
+    "AgeSlider": {
+      "you": "Vous"
+    }
+  }
+}
